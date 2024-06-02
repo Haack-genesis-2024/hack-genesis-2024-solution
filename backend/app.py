@@ -8,6 +8,8 @@ from flask_cors import CORS
 from datetime import timedelta
 from pdf_service import process_pdf_array
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 CORS(app, origins=["http://localhost:8080", "http://localhost:5173", "http://localhost:4173"], supports_credentials=True)
